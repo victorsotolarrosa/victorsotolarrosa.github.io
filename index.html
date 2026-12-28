@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Víctor Soto-Larrosa</title>
+<meta name="description" content="Víctor Soto-Larrosa, lecturer at Universidad Europea de Madrid. Career, publications, talks, participation in research projects, teaching and CV.">
+<meta name="author" content="Víctor Soto-Larrosa">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Víctor Soto-Larrosa">
+<meta property="og:description" content="Orthogonal polynomials, differential equations and machine learning.">
+<meta property="og:url" content="https://victorsotolarrosa.github.io/">
+<meta property="og:image" content="https://victorsotolarrosa.github.io/assets/vista-previa.jpg">
+<link rel="canonical" href="https://victorsotolarrosa.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icono-180.png">
+<link rel="preload" href="assets/fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>
+/* Elige el idioma antes de pintar la página: ?lang=es o ?lang=en, lo último elegido, o el del navegador. */
+(function () {
+  var l = new URLSearchParams(location.search).get('lang');
+  try { l = l || localStorage.getItem('idioma'); } catch (e) {}
+  l = l || ((navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+  document.documentElement.lang = l === 'es' ? 'es' : 'en';
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Víctor Soto-Larrosa",
+  "alternateName": "Víctor Soto Larrosa",
+  "url": "https://victorsotolarrosa.github.io/",
+  "jobTitle": "Lecturer",
+  "email": "mailto:victor.soto@universidadeuropea.es",
+  "worksFor": {"@type": "CollegeOrUniversity", "name": "Universidad Europea de Madrid"},
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "Universidad de Alcalá"},
+    {"@type": "CollegeOrUniversity", "name": "Universitat de València"},
+    {"@type": "CollegeOrUniversity", "name": "Universidad de Córdoba"}
+  ],
+  "knowsAbout": ["Orthogonal polynomials", "Moment differential equations", "Special functions", "Kernel methods", "Support vector machines"],
+  "sameAs": [
+    "https://orcid.org/0000-0002-7079-3646",
+    "https://www.researchgate.net/profile/Victor-Soto-Larrosa-2",
+    "https://www.linkedin.com/in/v%C3%ADctor-soto-larrosa-6ba532217/",
+    "https://portalcientifico.universidadeuropea.com/investigadores/1299479/detalle"
+  ]
+}
+</script>
+</head>
+
+<!--
+  CÓMO EDITAR ESTA PÁGINA
+  - Lo que va en class="en" se ve en inglés y lo que va en class="es", en español. Lo demás se ve siempre.
+  - Busca la palabra EDITAR para encontrar los sitios donde se añaden cosas.
+-->
+<body>
+<a class="saltar" href="#contenido"><span class="en">Skip to content</span><span class="es" lang="es">Ir al contenido</span></a>
+
+<nav class="barra" aria-label="Main">
+  <div class="marco">
+    <a class="marca" href="#inicio">V. Soto-Larrosa</a>
+    <div class="enlaces">
+      <a href="#sobre-mi"><span class="en">About</span><span class="es">Sobre mí</span></a>
+      <a href="#publicaciones"><span class="en">Publications</span><span class="es">Publicaciones</span></a>
+      <a href="#charlas"><span class="en">Talks</span><span class="es">Charlas</span></a>
+      <a href="#proyectos"><span class="en">Projects</span><span class="es">Proyectos</span></a>
+      <a href="#docencia"><span class="en">Teaching</span><span class="es">Docencia</span></a>
+      <a href="#contacto"><span class="en">Contact</span><span class="es">Contacto</span></a>
+    </div>
+    <button class="idioma" type="button" id="idioma"><span class="en" lang="es">Español</span><span class="es" lang="en">English</span></button>
+  </div>
+</nav>
+
+<header class="portada" id="inicio">
+  <div class="marco">
+    <div class="presentacion">
+      <h1>Víctor <span>Soto-Larrosa</span></h1>
+      <div class="lema">
+        <p><span class="en">Lecturer at Universidad Europea de Madrid</span><span class="es">Profesor en la Universidad Europea de Madrid</span></p>
+        <p><span class="en">PhD in Mathematics from Universidad de Alcalá</span><span class="es">Doctor en Matemáticas por la Universidad de Alcalá</span></p>
+      </div>
+      <p class="puesto"><span class="en">Orthogonal polynomials, differential equations and machine learning</span><span class="es">Polinomios ortogonales, ecuaciones diferenciales y aprendizaje automático</span></p>
+      <p class="botones">
+        <a class="boton" href="cv/cv-victor-soto-larrosa.pdf"><span class="en">Download CV (PDF)</span><span class="es">Descargar CV (PDF)</span></a>
+        <a class="boton claro" href="#publicaciones"><span class="en">See publications</span><span class="es">Ver publicaciones</span></a>
+      </p>
+    </div>
+  </div>
+  <img class="retrato" src="assets/victor-soto-larrosa.webp" width="1440" height="1440" alt="Víctor Soto-Larrosa">
+</header>
+
+<main id="contenido">
+
+<!-- ============================ SOBRE MÍ ============================ -->
+<section class="seccion" id="sobre-mi">
+  <div class="marco dos">
+    <h2><span class="en">About me</span><span class="es">Sobre mí</span></h2>
+    <div>
+      <div class="texto grande">
+        <p class="en">I hold a PhD in Mathematics from Universidad de Alcalá, awarded <i>cum laude</i>, and I am a lecturer in the Department of Biosciences at Universidad Europea de Madrid. My research is in mathematical analysis and focuses on moment differential equations and on orthogonal polynomials, including their applications to machine learning.</p>
+        <p class="es">Soy doctor en Matemáticas por la Universidad de Alcalá, con la calificación de sobresaliente <i>cum laude</i>, y profesor del Departamento de Biociencias de la Universidad Europea de Madrid. Mi investigación se enmarca en el análisis matemático y se centra en las ecuaciones diferenciales de momentos y en los polinomios ortogonales, incluidas sus aplicaciones al aprendizaje automático.</p>
+
+        <p class="en">I wrote my thesis under the supervision of <a href="https://portalcientifico.uah.es/investigadores/150765/detalle">Alberto Lastra</a> and <a href="https://sites.google.com/view/ehuertasce/personal-website">Edmundo J.&nbsp;Huertas</a>, within the AnFAO research group at Universidad de Alcalá. Its results have been published in four articles in international journals indexed in the Journal Citation Reports. Between 2022 and 2024 I worked as a researcher at this university, first on an INVESTIGO programme contract awarded through a competitive call and then as a research technician in project CM/JIN/2021-014.</p>
+        <p class="es">Realicé la tesis bajo la dirección de <a href="https://portalcientifico.uah.es/investigadores/150765/detalle">Alberto Lastra</a> y <a href="https://sites.google.com/view/ehuertasce/personal-website">Edmundo J.&nbsp;Huertas</a>, en el grupo de investigación AnFAO de la Universidad de Alcalá. Sus resultados se han publicado en cuatro artículos en revistas internacionales indexadas en el Journal Citation Reports. Entre 2022 y 2024 desarrollé mi actividad investigadora en esta universidad, primero con un contrato del programa INVESTIGO, obtenido en concurrencia competitiva, y después como técnico de investigación del proyecto CM/JIN/2021-014.</p>
+
+        <p class="en">I have completed two research stays at the Institute of Mathematical Sciences (ICMAT), in 2025 and 2026, hosted by Nuria Torrado. They dealt with orthogonal polynomial kernels for support vector machines and with the interpretation of the resulting models.</p>
+        <p class="es">He realizado dos estancias de investigación en el Instituto de Ciencias Matemáticas (ICMAT), en 2025 y 2026, con Nuria Torrado como investigadora anfitriona. Ambas se dedicaron al uso de núcleos de polinomios ortogonales en máquinas de vectores soporte y a la interpretación de los modelos resultantes.</p>
+
+        <p class="en">At Universidad Europea de Madrid I teach mathematics, statistics and biostatistics in science and health science degrees, in Spanish and in English, and I coordinate three of these courses. I was previously a tutor of Introduction to Differential Equations at UNED.</p>
+        <p class="es">En la Universidad Europea de Madrid imparto matemáticas, estadística y bioestadística en grados de ciencias y de ciencias de la salud, en español y en inglés, y coordino tres de estas asignaturas. Anteriormente fui profesor-tutor de Introducción a las Ecuaciones Diferenciales en la UNED.</p>
+
+        <p class="en">From 2024 to 2026 I was academic secretary and a member of the Executive Committee of the Ibero-American Network of Researchers in Orthogonal Polynomials, Functional Equations and Applications (<a href="https://ripoefa.com/">RIPOEFA</a>), of which I am now a permanent member. I also served on the organising committee of the international conference FASdiff25 and co-organised a special session at the 2024 Biennial Congress of the Royal Spanish Mathematical Society.</p>
+        <p class="es">Entre 2024 y 2026 fui secretario académico y miembro del Comité Ejecutivo de la Red Iberoamericana de Investigadores en Polinomios Ortogonales, Ecuaciones Funcionales y Aplicaciones (<a href="https://ripoefa.com/">RIPOEFA</a>), de la que actualmente soy miembro permanente. También he formado parte del comité organizador del congreso internacional FASdiff25 y he coorganizado una sesión especial del Congreso Bienal de la Real Sociedad Matemática Española de 2024.</p>
+      </div>
+
+      <h3 class="grupo"><span class="en">Professional experience</span><span class="es">Trayectoria profesional</span></h3>
+      <ul class="lista corta">
+        <li><span class="fecha"><span class="en">Since 2024</span><span class="es">Desde 2024</span></span><div><b><span class="en">Lecturer</span><span class="es">Profesor</span></b>, Universidad Europea de Madrid, <span class="en">Department of Biosciences</span><span class="es">Departamento de Biociencias</span></div></li>
+        <li><span class="fecha">2023–2025</span><div><b><span class="en">Tutor</span><span class="es">Profesor-tutor</span></b>, Universidad Nacional de Educación a Distancia (UNED), Madrid</div></li>
+        <li><span class="fecha">2023–2024</span><div><b><span class="en">Research technician</span><span class="es">Técnico de investigación</span></b>, Universidad de Alcalá, <span class="en">project</span><span class="es">proyecto</span> CM/JIN/2021-014</div></li>
+        <li><span class="fecha">2022–2023</span><div><b><span class="en">Researcher</span><span class="es">Personal investigador</span></b>, Universidad de Alcalá, <span class="en">INVESTIGO programme</span><span class="es">programa INVESTIGO</span></div></li>
+      </ul>
+
+      <h3 class="grupo"><span class="en">Academic background</span><span class="es">Trayectoria académica</span></h3>
+      <ul class="lista corta">
+        <li><span class="fecha">2026</span><div><b><span class="en">Research stay</span><span class="es">Estancia de investigación</span></b>, <span class="en">Institute of Mathematical Sciences (ICMAT), Madrid, 6 February to 31 July. Host: Nuria Torrado</span><span class="es">Instituto de Ciencias Matemáticas (ICMAT), Madrid, del 6 de febrero al 31 de julio. Investigadora anfitriona: Nuria Torrado</span></div></li>
+        <li><span class="fecha">2026</span><div><b><span class="en">PhD in Sciences (Mathematics)</span><span class="es">Doctorado en Ciencias (Matemáticas)</span></b>, Universidad de Alcalá, <span class="es">sobresaliente </span><i>cum laude</i></div></li>
+        <li><span class="fecha">2025</span><div><b><span class="en">Research stay</span><span class="es">Estancia de investigación</span></b>, <span class="en">Institute of Mathematical Sciences (ICMAT), Madrid, 3 February to 31 July. Host: Nuria Torrado</span><span class="es">Instituto de Ciencias Matemáticas (ICMAT), Madrid, del 3 de febrero al 31 de julio. Investigadora anfitriona: Nuria Torrado</span></div></li>
+        <li><span class="fecha">2021</span><div><b><span class="en">Master’s degree in Theoretical Physics</span><span class="es">Máster en Física Teórica</span></b>, Universitat de València</div></li>
+        <li><span class="fecha">2020</span><div><b><span class="en">Bachelor’s degree in Physics</span><span class="es">Grado en Física</span></b>, Universidad de Córdoba</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PUBLICACIONES ============================
+  EDITAR: para añadir un artículo, copia un <li>...</li> entero, pégalo el primero y cambia los datos. -->
+<section class="seccion pared" id="publicaciones">
+  <div class="marco dos">
+    <h2><span class="en">Publications</span><span class="es">Publicaciones</span></h2>
+    <div>
+      <h3 class="grupo"><span class="en">Journal articles</span><span class="es">Artículos</span></h3>
+      <ul class="lista">
+
+        <li><span class="fecha">2026</span><div>
+          <p class="titulo">On linear systems of moment differential equations with singularities of the first kind</p>
+          <p>A. Lastra, C. Prisuelos-Arribas, <b>V. Soto-Larrosa</b>. <i>Linear and Multilinear Algebra</i> 74(12), 1713–1746.</p>
+          <div class="accesos"><a href="https://doi.org/10.1080/03081087.2026.2705865">DOI</a><a href="https://arxiv.org/abs/2511.06302">arXiv</a>
+          <details><summary>BibTeX</summary><pre>@article{Lastra2026Linear,
+  author  = {Lastra, Alberto and Prisuelos-Arribas, Cruz and Soto-Larrosa, Víctor},
+  title   = {{On linear systems of moment differential equations with singularities of the first kind}},
+  journal = {Linear and Multilinear Algebra},
+  year    = {2026},
+  volume  = {74},
+  number  = {12},
+  pages   = {1713--1746},
+  doi     = {10.1080/03081087.2026.2705865}
+}</pre></details></div>
+        </div></li>
+
+        <li><span class="fecha">2026</span><div>
+          <p class="titulo">Symmetric truncated Freud polynomials</p>
+          <p>E.&nbsp;J.&nbsp;Huertas, A. Lastra, F. Marcellán, <b>V. Soto-Larrosa</b>. <i>Journal of Computational and Applied Mathematics</i> 476, 117080.</p>
+          <div class="accesos"><a href="https://doi.org/10.1016/j.cam.2025.117080">DOI</a><a href="https://arxiv.org/abs/2412.00764">arXiv</a>
+          <details><summary>BibTeX</summary><pre>@article{Huertas2026Freud,
+  author  = {Huertas, Edmundo J. and Lastra, Alberto and Marcellán, Francisco and Soto-Larrosa, Víctor},
+  title   = {{Symmetric truncated Freud polynomials}},
+  journal = {Journal of Computational and Applied Mathematics},
+  year    = {2026},
+  volume  = {476},
+  pages   = {117080},
+  doi     = {10.1016/j.cam.2025.117080}
+}</pre></details></div>
+        </div></li>
+
+        <li><span class="fecha">2026</span><div>
+          <p class="titulo">A moment generalization of some classical second-order differential equations generating classical polynomials</p>
+          <p>E.&nbsp;J.&nbsp;Huertas, A. Lastra, <b>V. Soto-Larrosa</b>. <i>Complex Variables and Elliptic Equations</i> 71(4), 796–820.</p>
+          <div class="accesos"><a href="https://doi.org/10.1080/17476933.2025.2488008">DOI</a><a href="https://arxiv.org/abs/2307.15415">arXiv</a>
+          <details><summary>BibTeX</summary><pre>@article{Huertas2026Moment,
+  author  = {Huertas, Edmundo J. and Lastra, Alberto and Soto-Larrosa, Víctor},
+  title   = {{A moment generalization of some classical second-order differential equations generating classical polynomials}},
+  journal = {Complex Variables and Elliptic Equations},
+  year    = {2026},
+  volume  = {71},
+  number  = {4},
+  pages   = {796--820},
+  doi     = {10.1080/17476933.2025.2488008}
+}</pre></details></div>
+        </div></li>
+
+        <li><span class="fecha">2025</span><div>
+          <p class="titulo">On zero behavior of higher-order Sobolev-type discrete <span class="junto"><i>q</i>-Hermite</span> I orthogonal polynomials</p>
+          <p>E.&nbsp;J.&nbsp;Huertas, A. Lastra, A. Soria-Lorente, <b>V. Soto-Larrosa</b>. <i>Numerical Algorithms</i> 99(1), 1–25.</p>
+          <div class="accesos"><a href="https://doi.org/10.1007/s11075-024-01868-y">DOI</a><a href="https://arxiv.org/abs/2402.03381">arXiv</a>
+          <details><summary>BibTeX</summary><pre>@article{Huertas2025Sobolev,
+  author  = {Huertas, Edmundo J. and Lastra, Alberto and Soria-Lorente, Anier and Soto-Larrosa, Víctor},
+  title   = {{On zero behavior of higher-order Sobolev-type discrete q-Hermite I orthogonal polynomials}},
+  journal = {Numerical Algorithms},
+  year    = {2025},
+  volume  = {99},
+  number  = {1},
+  pages   = {1--25},
+  doi     = {10.1007/s11075-024-01868-y}
+}</pre></details></div>
+        </div></li>
+
+      </ul>
+
+      <h3 class="grupo"><span class="en">Preprint</span><span class="es">Prepublicación</span></h3>
+      <ul class="lista">
+        <li><span class="fecha">2026</span><div>
+          <p class="titulo">Structural interpretability in SVMs with truncated orthogonal polynomial kernels</p>
+          <p><b>V. Soto-Larrosa</b>, N. Torrado, E.&nbsp;J.&nbsp;Huertas. arXiv:2604.15285.</p>
+          <div class="accesos"><a href="https://arxiv.org/abs/2604.15285">arXiv</a>
+          <details><summary>BibTeX</summary><pre>@misc{SotoLarrosa2026Kernels,
+  author = {Soto-Larrosa, Víctor and Torrado, Nuria and Huertas, Edmundo J.},
+  title  = {{Structural interpretability in SVMs with truncated orthogonal polynomial kernels}},
+  year   = {2026},
+  eprint = {2604.15285},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.ML}
+}</pre></details></div>
+        </div></li>
+      </ul>
+
+      <h3 class="grupo"><span class="en">PhD thesis</span><span class="es">Tesis doctoral</span></h3>
+      <ul class="lista">
+        <li><span class="fecha">2026</span><div>
+          <p class="titulo">Orthogonal Polynomials and Moment Differential Equations</p>
+          <p>Universidad de Alcalá<span class="en">, 10 July 2026. Supervisors: Alberto Lastra and Edmundo J.&nbsp;Huertas. Compendium of the four articles above.</span><span class="es">, 10 de julio de 2026. Directores: Alberto Lastra y Edmundo J.&nbsp;Huertas. Compendio de los cuatro artículos anteriores.</span></p>
+        </div></li>
+      </ul>
+      <p class="todo"><a href="soto-larrosa.bib"><span class="en">Download all references (.bib)</span><span class="es">Descargar todas las referencias (.bib)</span></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CHARLAS ============================
+  EDITAR: copia un <li>...</li>, pégalo el primero y cambia los datos. -->
+<section class="seccion" id="charlas">
+  <div class="marco dos">
+    <h2><span class="en">Talks</span><span class="es">Charlas</span></h2>
+    <ul class="lista corta charlas">
+      <li><span class="fecha"><span class="en">Apr 2026</span><span class="es">abr. 2026</span></span><div><p class="titulo">Polynomial solutions of generalized classical equations via moment differentiation</p><p><b><span class="en">Invited talk</span><span class="es">Charla invitada</span></b>. Special Functions’ Day at UBI, Covilhã, Portugal</p></div></li>
+      <li><span class="fecha"><span class="en">Jan 2026</span><span class="es">ene. 2026</span></span><div><p class="titulo" lang="es">Análisis semiclásico de polinomios ortogonales simétricos definidos por un peso Freud truncado</p><p><span class="en">Biennial Congress of the Royal Spanish Mathematical Society (RSME), Alicante</span><span class="es">Congreso Bienal de la RSME, Alicante</span></p></div></li>
+      <li><span class="fecha"><span class="en">Sep 2025</span><span class="es">sept. 2025</span></span><div><p class="titulo">Moment-based generalizations of classical second-order operators and their polynomial solutions</p><p><b><span class="en">Invited talk</span><span class="es">Charla invitada</span></b>. FASdiff25, Alcalá de Henares</p></div></li>
+      <li><span class="fecha"><span class="en">Mar 2025</span><span class="es">mar. 2025</span></span><div><p class="titulo">Generalizing classical polynomials via moment derivatives</p><p><b><span class="en">Invited talk</span><span class="es">Charla invitada</span></b>. <span class="en">Ibero-American Seminar on Mathematical Analysis and Applied Mathematics, online</span><span class="es">Seminario Iberoamericano de Análisis Matemático y Matemática Aplicada, en línea</span></p></div></li>
+      <li><span class="fecha"><span class="en">Sep 2024</span><span class="es">sept. 2024</span></span><div><p class="titulo">Zero dynamics and hypergeometric representation of Sobolev-type discrete <span class="junto"><i>q</i>-Hermite</span> I orthogonal polynomials</p><p>XVIII Workshop de Jóvenes Investigadores, Universidad Complutense de Madrid</p></div></li>
+      <li><span class="fecha"><span class="en">Jul 2024</span><span class="es">jul. 2024</span></span><div><p class="titulo">Semiclassical properties and zero dynamics of truncated Freud orthogonal polynomials</p><p><span class="en">VI Joint Meeting of the Spanish and Mexican mathematical societies (RSME-SMM), Valencia</span><span class="es">VI Encuentro Conjunto RSME-SMM, Valencia</span></p></div></li>
+      <li><span class="fecha"><span class="en">Jun 2024</span><span class="es">jun. 2024</span></span><div><p class="titulo">Truncated Freud polynomials</p><p>OPSFA17, Granada</p></div></li>
+      <li><span class="fecha"><span class="en">May 2024</span><span class="es">may. 2024</span></span><div><p class="titulo">On a generalization of some classical polynomial sequences via second-order moment-differential equations</p><p>EARCO XXII, Alcalá de Henares</p></div></li>
+      <li><span class="fecha"><span class="en">Jan 2024</span><span class="es">ene. 2024</span></span><div><p class="titulo">On a moment generalization of some classical second-order differential equations generating classical orthogonal polynomials</p><p><b><span class="en">Poster</span><span class="es">Póster</span></b>. <span class="en">Biennial Congress of the RSME, Pamplona</span><span class="es">Congreso Bienal de la RSME, Pamplona</span></p></div></li>
+      <li><span class="fecha"><span class="en">Dec 2023</span><span class="es">dic. 2023</span></span><div><p class="titulo" lang="es">Ecuaciones momento-diferenciales de segundo orden y polinomios ortogonales</p><p><b><span class="en">Poster and short talk</span><span class="es">Póster y charla breve</span></b>. <span lang="es">Dos Días de Polinomios Ortogonales</span>, Almería</p></div></li>
+      <li><span class="fecha"><span class="en">Nov 2023</span><span class="es">nov. 2023</span></span><div><p class="titulo">Novel kind of recurrence formula and zero behavior for higher-order <span class="junto"><i>q</i>-Hermite</span> I-Sobolev-type orthogonal polynomials</p><p><b><span class="en">Invited talk</span><span class="es">Charla invitada</span></b>. <span class="en">GAMA seminar</span><span class="es">Seminario GAMA</span>, Universidad Carlos III de Madrid</p></div></li>
+      <li><span class="fecha"><span class="en">Nov 2023</span><span class="es">nov. 2023</span></span><div><p class="titulo">Analytic properties and zero behaviour of <span class="junto"><i>q</i>-Hermite</span> I higher-order Sobolev-type orthogonal polynomials</p><p>V BYMAT Conference, ICMAT, Madrid</p></div></li>
+      <li><span class="fecha"><span class="en">Oct 2023</span><span class="es">oct. 2023</span></span><div><p class="titulo" lang="es">Soluciones polinomiales de ecuaciones momento-diferenciales de segundo orden</p><p><span class="en">Doctoral students’ seminar</span><span class="es">Seminario de Doctorandos</span>, Universidad Complutense de Madrid</p></div></li>
+      <li><span class="fecha"><span class="en">Jul 2023</span><span class="es">jul. 2023</span></span><div><p class="titulo">On a moment generalization of some classical second-order differential equations generating classical orthogonal polynomials</p><p><b><span class="en">Invited talk</span><span class="es">Charla invitada</span></b>. <span class="en">GAMA seminar</span><span class="es">Seminario GAMA</span>, Universidad Carlos III de Madrid</p></div></li>
+      <li><span class="fecha"><span class="en">Jun 2023</span><span class="es">jun. 2023</span></span><div><p class="titulo">Matrix version of a three-term recurrence formula with rational coefficients for <span class="junto"><i>q</i>-Hermite</span> Sobolev-type orthogonal polynomials</p><p>ILAS 2023, Universidad Politécnica de Madrid</p></div></li>
+      <li><span class="fecha"><span class="en">Jun 2023</span><span class="es">jun. 2023</span></span><div><p class="titulo">Analytic properties for Sobolev-type discrete <span class="junto"><i>q</i>-Hermite</span> I orthogonal polynomials</p><p>Orthogonal Polynomials and Applications, KU Leuven, <span class="en">Belgium</span><span class="es">Bélgica</span></p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ PROYECTOS ============================ -->
+<section class="seccion pared" id="proyectos">
+  <div class="marco dos">
+    <h2><span class="en">Projects</span><span class="es">Proyectos</span></h2>
+    <div>
+      <h3 class="grupo"><span class="en">Participation in competitive research projects</span><span class="es">Participación en proyectos competitivos</span></h3>
+      <ul class="lista">
+        <li><span class="fecha">2025–2028</span><div><p class="titulo"><span class="en">Orthogonality, Approximation and Integrability: Applications in Classical and Quantum Stochastic Processes</span><span class="es">Ortogonalidad, Aproximación e Integrabilidad: Aplicaciones en Procesos Estocásticos Clásicos y Cuánticos</span></p><p><b><span class="en">Member of the work team</span><span class="es">Miembro del equipo de trabajo</span></b>. PID2024-155133NB-I00, <span class="en">Spanish Ministry of Science, Innovation and Universities. Principal investigators:</span><span class="es">Ministerio de Ciencia, Innovación y Universidades. Investigadores principales:</span> Manuel Domínguez de la Iglesia <span class="en">and</span><span class="es">y</span> Manuel Mañas Baena</p></div></li>
+        <li><span class="fecha">2025–2026</span><div><p class="titulo"><span class="en">Spectral Analysis of Open Quantum Stochastic Processes: Dynamics, Properties and Applications</span><span class="es">Análisis Espectral de Procesos Estocásticos Cuánticos Abiertos: Dinámicas, Propiedades y Aplicaciones</span></p><p><b><span class="en">Team member</span><span class="es">Miembro del equipo</span></b>. PIUAH25/CC-006, Universidad de Alcalá. <span class="en">Principal investigator:</span><span class="es">Investigador principal:</span> Manuel Domínguez de la Iglesia</p></div></li>
+        <li><span class="fecha">2024–2025</span><div><p class="titulo"><span class="en">Quantum Support Vector Machines and Optimisation in Quantum Machine Learning</span><span class="es">Quantum Support Vector Machines y optimización en Quantum Machine Learning</span></p><p><b><span class="en">Member of the research team</span><span class="es">Miembro del equipo investigador</span></b>. PIUAH24/IA-021, Universidad de Alcalá. <span class="en">Principal investigator:</span><span class="es">Investigador principal:</span> Alberto Lastra Sedano</p></div></li>
+        <li><span class="fecha">2022–2023</span><div><p class="titulo"><span class="en">Orthogonality and Functional Equations: Theory and Applications</span><span class="es">Ortogonalidad y Ecuaciones Funcionales: Teoría y Aplicaciones</span></p><p><b><span class="en">Team member</span><span class="es">Miembro del equipo</span></b>. CM/JIN/2021-014, Comunidad de Madrid <span class="en">and</span><span class="es">y</span> Universidad de Alcalá. <span class="en">Principal investigator:</span><span class="es">Investigador principal:</span> Edmundo J.&nbsp;Huertas Cejudo</p></div></li>
+      </ul>
+
+      <h3 class="grupo"><span class="en">Other academic activities</span><span class="es">Otras actividades científicas</span></h3>
+      <ul class="lista">
+        <li><span class="fecha"><span class="en">Current</span><span class="es">Actualidad</span></span><div><b><span class="en">Member of the research group</span><span class="es">Miembro del grupo de investigación</span></b> <a href="https://www.uah.es/es/investigacion/unidades-de-investigacion/grupos-de-investigacion/Analisis-Funcional-teoria-asintotica-y-ortogonalidad-Functional-Analysis-asymptotics-and-orthogonality/">AnFAO</a>, <span class="en">Functional Analysis: asymptotics and orthogonality</span><span class="es">Análisis Funcional: teoría asintótica y ortogonalidad</span>, Universidad de Alcalá</div></li>
+        <li><span class="fecha">2026</span><div><b><span class="en">Reviewer</span><span class="es">Revisor</span></b>, <i>Mathematica Slovaca</i></div></li>
+        <li><span class="fecha">2024–2026</span><div><b><span class="en">Academic secretary</span><span class="es">Secretario académico</span></b> <span class="en">and member of the Executive Committee, Ibero-American Network of Researchers in Orthogonal Polynomials, Functional Equations and Applications</span><span class="es">y miembro del Comité Ejecutivo, Red Iberoamericana de Investigadores en Polinomios Ortogonales, Ecuaciones Funcionales y Aplicaciones</span> (<a href="https://ripoefa.com/">RIPOEFA</a>)</div></li>
+        <li><span class="fecha">2025</span><div><b><span class="en">Member of the organising committee</span><span class="es">Miembro del comité organizador</span></b>, <span class="en">international conference</span><span class="es">congreso internacional</span> Formal and Analytic Solutions of Differential Equations (FASdiff25), Alcalá de Henares</div></li>
+        <li><span class="fecha">2024</span><div><b><span class="en">Co-organiser of the special session</span><span class="es">Coorganizador de la sesión especial</span></b> <span class="en">Orthogonal polynomials, special functions and applications, Biennial Congress of the Royal Spanish Mathematical Society (RSME), Pamplona</span><span class="es">«Polinomios ortogonales, funciones especiales y aplicaciones», Congreso Bienal de la Real Sociedad Matemática Española (RSME), Pamplona</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ DOCENCIA ============================ -->
+<section class="seccion" id="docencia">
+  <div class="marco dos">
+    <h2><span class="en">Teaching</span><span class="es">Docencia</span></h2>
+    <div>
+      <div class="texto grande">
+        <p class="en">Since September 2024 I have taught more than 1,000 hours at Universidad Europea de Madrid, in Spanish and in English. My overall student rating is 4.55 out of 5 (89 responses, academic years 2024–2025 and 2025–2026).</p>
+        <p class="es">Desde septiembre de 2024 he impartido más de 1000 horas de docencia en la Universidad Europea de Madrid, en español y en inglés. La valoración global del alumnado es de 4,55 sobre 5 (89 respuestas, cursos 2024–2025 y 2025–2026).</p>
+      </div>
+      <table class="asignaturas">
+        <thead><tr><th scope="col"><span class="en">Course</span><span class="es">Asignatura</span></th><th scope="col"><span class="en">Degree</span><span class="es">Titulación</span></th></tr></thead>
+        <tbody>
+          <tr><td><b><span class="en">Mathematics</span><span class="es">Matemáticas</span></b><span class="en">, coordinator</span><span class="es">, coordinador</span></td><td><span class="en">Biotechnology, Pharmacy</span><span class="es">Biotecnología, Farmacia</span></td></tr>
+          <tr><td><b><span class="en">Statistics</span><span class="es">Estadística</span></b><span class="en">, coordinator</span><span class="es">, coordinador</span></td><td><span class="en">Environment and Sustainability</span><span class="es">Medioambiente y Sostenibilidad</span></td></tr>
+          <tr><td><b><span class="en">Biostatistics</span><span class="es">Bioestadística</span></b><span class="en">, coordinator</span><span class="es">, coordinador</span></td><td><span class="en">Biotechnology, Biomedicine, Study Abroad programme</span><span class="es">Biotecnología, Biomedicina, programa Study Abroad</span></td></tr>
+          <tr><td><b><span class="en">Statistics and Epidemiology</span><span class="es">Estadística y Epidemiología</span></b></td><td><span class="en">Pharmacy, Human Nutrition and Dietetics</span><span class="es">Farmacia, Nutrición Humana y Dietética</span></td></tr>
+          <tr><td><b><span class="en">Epidemiology, Public Health and Applied Biostatistics</span><span class="es">Epidemiología, Salud Pública y Bioestadística Aplicada</span></b></td><td><span class="en">Dentistry</span><span class="es">Odontología</span></td></tr>
+          <tr><td><b><span class="en">Computing</span><span class="es">Informática</span></b></td><td><span class="en">Pharmacy, Biotechnology</span><span class="es">Farmacia, Biotecnología</span></td></tr>
+          <tr><td><b><span class="en">Introduction to Differential Equations</span><span class="es">Introducción a las Ecuaciones Diferenciales</span></b></td><td><span class="en">Mathematics, UNED (2023 to 2025)</span><span class="es">Matemáticas, UNED (de 2023 a 2025)</span></td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="grupo"><span class="en">Bachelor’s theses co-supervised at Universidad de Alcalá</span><span class="es">Trabajos Fin de Grado codirigidos en la Universidad de Alcalá</span></h3>
+      <ul class="lista">
+        <li><span class="fecha">2026</span><div lang="es">Clasificación SVM mediante <i>kernels</i> de tipo Christoffel-Darboux y su conexión con Quantum Machine Learning (QML-QSVM)</div></li>
+        <li><span class="fecha">2026</span><div lang="es">Aplicaciones de núcleos en aprendizaje automático supervisado: perceptrones y otros métodos <i>kernel</i></div></li>
+        <li><span class="fecha">2025</span><div lang="es">Análisis y aplicaciones de la transformada cuántica de Fourier (QFT): las matemáticas en la computación cuántica</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ CONTACTO ============================ -->
+<footer class="contacto" id="contacto">
+  <div class="marco">
+    <h2><span class="en">Contact</span><span class="es">Contacto</span></h2>
+    <p class="correo"><a href="mailto:victor.soto@universidadeuropea.es">victor.soto<wbr>@universidadeuropea.es</a></p>
+    <div class="tres">
+      <address>
+        <span class="en">Department of Biosciences</span><span class="es">Departamento de Biociencias</span><br>
+        Universidad Europea de Madrid<br>
+        C/ Tajo s/n, 28670 Villaviciosa de Odón<br>
+        Madrid, <span class="en">Spain</span><span class="es">España</span>
+      </address>
+      <!-- EDITAR: enlaces a tus perfiles. Los tres que están entre marcas de comentario se activan
+           poniendo la dirección en lugar de DIRECCION y quitando esas marcas. -->
+      <ul class="perfiles">
+        <li><a href="https://orcid.org/0000-0002-7079-3646">ORCID 0000-0002-7079-3646</a></li>
+        <li><a href="https://arxiv.org/search/?query=Soto-Larrosa&amp;searchtype=author">arXiv</a></li>
+        <li><a href="https://www.researchgate.net/profile/Victor-Soto-Larrosa-2">ResearchGate</a></li>
+        <li><a href="https://portalcientifico.universidadeuropea.com/investigadores/1299479/detalle"><span class="en">UEM research portal</span><span class="es">Portal científico de la UEM</span></a></li>
+        <li><a href="https://www.linkedin.com/in/v%C3%ADctor-soto-larrosa-6ba532217/">LinkedIn</a></li>
+        <!-- <li><a href="DIRECCION">Scopus</a></li> -->
+        <!-- <li><a href="DIRECCION">Web of Science</a></li> -->
+        <!-- <li><a href="DIRECCION">Google Scholar</a></li> -->
+      </ul>
+      <p><a class="boton claro" href="cv/cv-victor-soto-larrosa.pdf"><span class="en">Download CV (PDF)</span><span class="es">Descargar CV (PDF, en inglés)</span></a></p>
+    </div>
+    <!-- EDITAR: fecha de la última actualización -->
+    <p class="final"><span class="en">Last updated: December 2026</span><span class="es">Última actualización: diciembre de 2026</span></p>
+  </div>
+</footer>
+
+<script src="pagina.js"></script>
+</body>
+</html>
