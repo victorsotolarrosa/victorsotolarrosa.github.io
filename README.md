@@ -10,6 +10,7 @@ Página estática, sin instalación ni programas intermedios: lo que hay en esto
 | `cv/cv-victor-soto-larrosa.pdf` | El CV que se descarga desde la página |
 | `soto-larrosa.bib` | Todas las referencias |
 | `assets/` | Foto, iconos y tipografías |
+| `google1dea5e068121515d.html` | Con él comprueba Google que la web es tuya; no lo borres |
 
 ## Cómo actualizarla
 
