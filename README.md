@@ -14,7 +14,7 @@ Página estática, sin instalación ni programas intermedios: lo que hay en esto
 ## Cómo actualizarla
 
 1. Abre `index.html` en GitHub y pulsa el lápiz («Edit this file»).
-2. Busca la palabra `EDITAR`: marca los sitios donde se añaden artículos, charlas, perfiles y la fecha.
+2. Busca la palabra `EDITAR`: marca los sitios donde se añaden artículos, comunicaciones, perfiles y la fecha.
 3. Copia un elemento `<li>...</li>` entero, pégalo el primero de su lista y cambia los datos.
 4. Pulsa «Commit changes». El cambio se ve en la web al cabo de unos minutos.
 

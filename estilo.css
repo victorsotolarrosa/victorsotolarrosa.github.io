@@ -63,9 +63,9 @@ h1 span{display:block;white-space:nowrap}
 /* ---------- secciones ---------- */
 .seccion{padding-block:clamp(60px,8vw,108px)}
 .seccion.pared{background:var(--pared-clara)}
-.dos{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,8.8fr);gap:28px 40px}
-h2{font-size:clamp(32px,3.3vw,42px);letter-spacing:-.012em}
-@media (min-width:861px){.dos>h2{position:sticky;top:100px;align-self:start}}
+.dos{display:grid;grid-template-columns:minmax(0,3.5fr) minmax(0,8.5fr);gap:28px 40px}
+h2{font-size:clamp(30px,3vw,38px);letter-spacing:-.012em}
+@media (min-width:1021px){.dos>h2{position:sticky;top:100px;align-self:start}}
 h3.grupo{font-size:clamp(23px,2.1vw,28px);margin:56px 0 14px}
 div>h3.grupo:first-child{margin-top:6px}
 .texto{max-width:42em;display:grid;gap:1em}
@@ -75,8 +75,8 @@ div>h3.grupo:first-child{margin-top:6px}
 .lista>li{display:grid;grid-template-columns:116px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--filete)}
 .texto+.lista{margin-top:44px}
 .lista.corta>li{padding:13px 0}
-.charlas .titulo{font-size:17px;font-weight:600}
-.charlas .titulo+p{margin-top:1px;font-size:16px}
+.comunicaciones .titulo{font-size:17px;font-weight:600}
+.comunicaciones .titulo+p{margin-top:1px;font-size:16px}
 .junto{white-space:nowrap}
 .fecha{font-family:var(--titulos);font-weight:600;font-size:16.5px;color:var(--azul);line-height:1.62;white-space:nowrap}
 .titulo{font-weight:650;font-size:18.5px;line-height:1.4;text-wrap:pretty}
@@ -117,6 +117,8 @@ address{font-style:normal}
 
 /* ---------- pantallas medianas y teléfonos ---------- */
 @media (max-width:1020px){
+  .dos{grid-template-columns:minmax(0,1fr)}
+  h2{font-size:clamp(30px,8.7vw,34px)}
   .marca{display:none}
   .enlaces{margin-inline-end:auto;margin-inline-start:-9px}
   .barra .marco{gap:12px}
@@ -126,7 +128,6 @@ address{font-style:normal}
   .retrato{width:min(50vw,clamp(430px,calc(100svh - 60px - 9svh),600px))}
 }
 @media (max-width:860px){
-  .dos{grid-template-columns:minmax(0,1fr)}
   .tres{grid-template-columns:minmax(0,1fr)}
   .enlaces{overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to left,transparent,#000 28px);mask-image:linear-gradient(to left,transparent,#000 28px);padding-inline-end:24px}
   .enlaces::-webkit-scrollbar{display:none}
